@@ -7,7 +7,6 @@ directory = "./public"
 binding = "ASSETS"
 run_worker_first = ["/api/*", "/uploads/*"]
 
-# Bir marta: npx wrangler kv namespace create DB  -> chiqqan id ni pastga qo'ying
 [[kv_namespaces]]
 binding = "DB"
-id = "00000000000000000000000000000000"
+id = "823c44f5756740d888488163b6a6e2d8"
